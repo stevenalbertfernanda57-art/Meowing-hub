@@ -11,7 +11,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Extract MEOWING project
-        run: unzip -q meowing-stage2.zip
+        run: unzip -q meowing-stage3.zip
 
       - name: Set up Java 17
         uses: actions/setup-java@v4
